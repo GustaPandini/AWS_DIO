@@ -1,0 +1,49 @@
+RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+
+Data: 24/08/2025
+Empresa: Abstergo Industries
+Responsável: Gustavo Luís Pandini
+
+Introdução
+
+Este relatório apresenta o processo de implementação de ferramentas na empresa Abstergo Industries, realizado por Gustavo Pandini. O objetivo do projeto foi elencar 3 serviços AWS, com a finalidade de reduzir custos imediatos.
+
+Descrição do Projeto
+
+O projeto de implementação de ferramentas foi dividido em 3 etapas, cada uma com seus objetivos específicos. A seguir, serão descritas as etapas do projeto:
+
+Etapa 1:
+
+Amazon S3 (Simple Storage Service)
+
+Foco: Armazenamento de arquivos em nuvem com alta durabilidade e baixo custo.
+
+Descrição de caso de uso: Substituição de servidores locais de arquivos por buckets no S3, reduzindo custos de infraestrutura e garantindo escalabilidade para armazenamento de documentos corporativos e backups.
+
+Etapa 2:
+
+Amazon EC2 com Auto Scaling
+
+Foco: Execução de servidores virtuais com escalabilidade sob demanda.
+
+Descrição de caso de uso: Migração de aplicações internas para instâncias EC2, configurando Auto Scaling para ajustar automaticamente a capacidade conforme a demanda. Isso reduziu o desperdício de recursos, já que o ambiente se adapta automaticamente ao volume de acessos.
+
+Etapa 3:
+
+Amazon RDS (Relational Database Service)
+
+Foco: Banco de dados relacional gerenciado em nuvem.
+
+Descrição de caso de uso: Substituição de servidores de banco de dados locais por instâncias RDS com MySQL, eliminando custos de manutenção de hardware, licenciamento e backups manuais, além de melhorar a disponibilidade e segurança do ambiente de dados.
+
+Conclusão
+
+A implementação de ferramentas na empresa Abstergo Industries tem como objetivo o lucro e satisfação dos clientes, o que aumentará a eficiência e a produtividade da empresa. Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da organização.
+
+Anexos
+
+Bootcamp DIO Wex .NET
+
+Assinatura do Responsável pelo Projeto:
+
+Gustavo Pandini
